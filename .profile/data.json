@@ -1,13 +1,13 @@
 {
- "key": "53472ac0",
+ "key": "1bfb9daa",
  "stars": 5,
- "contributions": 54,
- "repos": 9,
+ "contributions": 57,
+ "repos": 10,
  "followers": 1,
  "languages": [
   [
    "Kotlin",
-   654570
+   970855
   ],
   [
    "C++",
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 30,
     "today": true
    },
@@ -128,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 3
  },
  "pins": [],
@@ -191,6 +191,15 @@
     "open-source",
     "russian"
    ]
+  },
+  {
+   "name": "clasp",
+   "url": "https://github.com/121kirillmorti/clasp",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
   },
   {
    "name": "open-piggy-bank",
