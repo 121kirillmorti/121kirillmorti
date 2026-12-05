@@ -1,17 +1,21 @@
 {
- "key": "cf2e4b86",
+ "key": "814fbc38",
  "stars": 6,
- "contributions": 57,
- "repos": 10,
+ "contributions": 71,
+ "repos": 11,
  "followers": 1,
  "languages": [
   [
    "Kotlin",
-   970855
+   1157274
   ],
   [
    "C++",
    145762
+  ],
+  [
+   "Python",
+   113800
   ],
   [
    "C#",
@@ -24,10 +28,6 @@
   [
    "HTML",
    86764
-  ],
-  [
-   "Python",
-   63840
   ],
   [
    "CSS",
@@ -141,14 +141,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 14,
     "day": 5,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 3
  },
  "pins": [],
@@ -210,6 +210,21 @@
     "offline",
     "open-source",
     "russian"
+   ]
+  },
+  {
+   "name": "exteragram-ghost-list",
+   "url": "https://github.com/121kirillmorti/exteragram-ghost-list",
+   "text": "Ghost List — exteraGram plugin: hide chosen users from chat list, suppress messages, notifications and calls (client-side ignore list)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "exteragram",
+    "plugin",
+    "privacy",
+    "python",
+    "telegram"
    ]
   },
   {
