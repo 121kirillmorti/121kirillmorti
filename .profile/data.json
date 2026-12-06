@@ -1,8 +1,8 @@
 {
- "key": "814fbc38",
+ "key": "ee35161",
  "stars": 6,
- "contributions": 71,
- "repos": 11,
+ "contributions": 76,
+ "repos": 13,
  "followers": 1,
  "languages": [
   [
@@ -10,12 +10,16 @@
    1157274
   ],
   [
+   "Rust",
+   305916
+  ],
+  [
    "C++",
-   145762
+   177067
   ],
   [
    "Python",
-   113800
+   118041
   ],
   [
    "C#",
@@ -28,50 +32,9 @@
   [
    "HTML",
    86764
-  ],
-  [
-   "CSS",
-   42157
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 15,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 16,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 17,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 18,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 19,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 20,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 21,
-    "today": false
-   }
-  ],
   [
    {
     "c": 3,
@@ -141,14 +104,27 @@
     "today": false
    },
    {
-    "c": 14,
+    "c": 16,
     "day": 5,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 3,
+    "day": 6,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 3
  },
  "pins": [],
@@ -210,6 +186,32 @@
     "offline",
     "open-source",
     "russian"
+   ]
+  },
+  {
+   "name": "vibe-calculator",
+   "url": "https://github.com/121kirillmorti/vibe-calculator",
+   "text": "Калькулятор на Python, навайбкожен за 5 минут",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "vr-hand-mouse",
+   "url": "https://github.com/121kirillmorti/vr-hand-mouse",
+   "text": "6DoF hand tracking + index-finger M5StickC Plus 2 IMU cursor for Linux (camera=screen, ABS uinput, Hyprland/KDE)",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "hyprland",
+    "m5stickc",
+    "mediapipe",
+    "onnxruntime",
+    "rust",
+    "uinput",
+    "wayland"
    ]
   },
   {
