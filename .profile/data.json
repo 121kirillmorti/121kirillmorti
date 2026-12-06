@@ -1,8 +1,8 @@
 {
- "key": "ee35161",
+ "key": "e96a254a",
  "stars": 6,
- "contributions": 76,
- "repos": 13,
+ "contributions": 77,
+ "repos": 14,
  "followers": 1,
  "languages": [
   [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 3,
+    "c": 4,
     "day": 6,
     "today": true
    },
@@ -186,6 +186,22 @@
     "offline",
     "open-source",
     "russian"
+   ]
+  },
+  {
+   "name": "FingerprintIcon",
+   "url": "https://github.com/121kirillmorti/FingerprintIcon",
+   "text": "Xposed module: custom lock-screen fingerprint icon with Material 3 Expressive shapes and animations",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": [
+    "android",
+    "fingerprint",
+    "kernelsu",
+    "lockscreen",
+    "material3",
+    "xposed"
    ]
   },
   {
