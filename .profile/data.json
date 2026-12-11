@@ -1,13 +1,13 @@
 {
- "key": "128c3053",
+ "key": "b319cc8b",
  "stars": 7,
- "contributions": 78,
- "repos": 14,
+ "contributions": 83,
+ "repos": 15,
  "followers": 1,
  "languages": [
   [
    "Kotlin",
-   1157274
+   1240867
   ],
   [
    "Rust",
@@ -19,7 +19,11 @@
   ],
   [
    "Python",
-   118041
+   140673
+  ],
+  [
+   "HTML",
+   122510
   ],
   [
    "C#",
@@ -28,10 +32,6 @@
   [
    "JavaScript",
    92996
-  ],
-  [
-   "HTML",
-   86764
   ]
  ],
  "days": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 5,
     "day": 11,
     "today": true
    },
@@ -144,7 +144,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 3
  },
  "pins": [],
@@ -206,6 +206,23 @@
     "offline",
     "open-source",
     "russian"
+   ]
+  },
+  {
+   "name": "osu-touchpad",
+   "url": "https://github.com/121kirillmorti/osu-touchpad",
+   "text": "Телефон → Z/X для osu!lazer: ПК-мост на Python + Android в Material You (удержание, своп, автопоиск)",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "material-you",
+    "osu",
+    "osu-lazer",
+    "python",
+    "touchpad",
+    "websocket"
    ]
   },
   {
