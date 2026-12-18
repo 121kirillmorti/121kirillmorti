@@ -1,8 +1,8 @@
 {
- "key": "c3141f4d",
+ "key": "bc6d9a62",
  "stars": 6,
- "contributions": 88,
- "repos": 16,
+ "contributions": 91,
+ "repos": 17,
  "followers": 1,
  "languages": [
   [
@@ -22,16 +22,16 @@
    140673
   ],
   [
+   "JavaScript",
+   127030
+  ],
+  [
    "HTML",
-   123229
+   123917
   ],
   [
    "C#",
    110290
-  ],
-  [
-   "JavaScript",
-   106963
   ]
  ],
  "days": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 8,
     "day": 18,
     "today": true
    },
@@ -207,6 +207,15 @@
     "open-source",
     "russian"
    ]
+  },
+  {
+   "name": "orbita",
+   "url": "https://github.com/121kirillmorti/orbita",
+   "text": "Орбита — концепт соцсети геолокации, scroll-анимация Земли",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "mira-ai-bot",
