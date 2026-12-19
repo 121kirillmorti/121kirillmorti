@@ -1,8 +1,8 @@
 {
- "key": "aa2a2041",
+ "key": "4f7a81df",
  "stars": 6,
- "contributions": 113,
- "repos": 24,
+ "contributions": 147,
+ "repos": 27,
  "followers": 1,
  "languages": [
   [
@@ -14,20 +14,20 @@
    305916
   ],
   [
+   "JavaScript",
+   238851
+  ],
+  [
+   "Python",
+   195613
+  ],
+  [
    "HTML",
-   192776
+   195311
   ],
   [
    "C++",
    177067
-  ],
-  [
-   "Python",
-   170686
-  ],
-  [
-   "JavaScript",
-   127030
   ],
   [
    "C#",
@@ -136,12 +136,12 @@
     "today": false
    },
    {
-    "c": 8,
+    "c": 10,
     "day": 18,
     "today": false
    },
    {
-    "c": 22,
+    "c": 54,
     "day": 19,
     "today": true
    }
@@ -211,6 +211,33 @@
     "open-source",
     "russian"
    ]
+  },
+  {
+   "name": "majak-pitch",
+   "url": "https://github.com/121kirillmorti/majak-pitch",
+   "text": "Маяк — спокойствие в каждом классе (питч)",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "majak",
+   "url": "https://github.com/121kirillmorti/majak",
+   "text": "Маяк — бот-модератор школьных чатов. Спокойствие в каждом классе.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "sentra",
+   "url": "https://github.com/121kirillmorti/sentra",
+   "text": "SENTRA — ИИ-учёт времени и анализ процессов: 3D-презентация",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "sklad-cell-demo",
