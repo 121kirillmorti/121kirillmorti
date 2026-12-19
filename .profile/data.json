@@ -1,8 +1,8 @@
 {
- "key": "c4831701",
+ "key": "aa2a2041",
  "stars": 6,
- "contributions": 91,
- "repos": 17,
+ "contributions": 113,
+ "repos": 24,
  "followers": 1,
  "languages": [
   [
@@ -14,20 +14,20 @@
    305916
   ],
   [
+   "HTML",
+   192776
+  ],
+  [
    "C++",
    177067
   ],
   [
    "Python",
-   140673
+   170686
   ],
   [
    "JavaScript",
    127030
-  ],
-  [
-   "HTML",
-   123917
   ],
   [
    "C#",
@@ -141,14 +141,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 22,
     "day": 19,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 3
  },
  "pins": [],
@@ -211,6 +211,69 @@
     "open-source",
     "russian"
    ]
+  },
+  {
+   "name": "sklad-cell-demo",
+   "url": "https://github.com/121kirillmorti/sklad-cell-demo",
+   "text": "Демо: поиск товара на складе по ячейке, схема склада, лист сборки по маршруту, приход и журнал",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "halo-store-demo",
+   "url": "https://github.com/121kirillmorti/halo-store-demo",
+   "text": "Демо: магазин наушников в стиле Nothing, оформление заказа, блок закрытого канала за Stars",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "stars-access-bot-demo",
+   "url": "https://github.com/121kirillmorti/stars-access-bot-demo",
+   "text": "Демо: продажа доступа в закрытый канал за Telegram Stars (aiogram 3, тесты)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "halo-3d-demo",
+   "url": "https://github.com/121kirillmorti/halo-3d-demo",
+   "text": "Демо: лендинг корпоративной платформы данных с 3D-планетой (three.js + GSAP ScrollTrigger)",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "auction-bot-demo",
+   "url": "https://github.com/121kirillmorti/auction-bot-demo",
+   "text": "Демо: аукцион автомобилей в Telegram (Python, aiogram 3, тесты)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "office-shop-demo",
+   "url": "https://github.com/121kirillmorti/office-shop-demo",
+   "text": "Демо: магазин офисных товаров, кабинет, отчёт, панель менеджера (HTML/JS)",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "barber-booking-demo",
+   "url": "https://github.com/121kirillmorti/barber-booking-demo",
+   "text": "Демо: онлайн-запись в барбершоп (HTML/JS)",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
   },
   {
    "name": "orbita",
