@@ -1,8 +1,8 @@
 {
- "key": "1533789",
+ "key": "93c634da",
  "stars": 6,
- "contributions": 147,
- "repos": 27,
+ "contributions": 158,
+ "repos": 29,
  "followers": 1,
  "languages": [
   [
@@ -14,16 +14,16 @@
    305916
   ],
   [
+   "HTML",
+   282426
+  ],
+  [
    "JavaScript",
    238851
   ],
   [
    "Python",
    195613
-  ],
-  [
-   "HTML",
-   195311
   ],
   [
    "C++",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 11,
     "day": 20,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 3
  },
  "pins": [],
@@ -187,6 +187,24 @@
     "open-source",
     "russian"
    ]
+  },
+  {
+   "name": "door-hardware-demo",
+   "url": "https://github.com/121kirillmorti/door-hardware-demo",
+   "text": "Демо-лендинг дверной фурнитуры: нажатие ручки, дверь открывается и камера проходит в проём, перелив металла, ключ на кнопке заявки (GSAP ScrollTrigger)",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "ado-tv-wall",
+   "url": "https://github.com/121kirillmorti/ado-tv-wall",
+   "text": "3D-стена старых телевизоров (three.js + GSAP): свечение при наведении, выбранные экраны выводят ado в стиле VHS",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
   },
   {
    "name": "majak-pitch",
