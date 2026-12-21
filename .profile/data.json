@@ -1,8 +1,8 @@
 {
- "key": "f57c620f",
+ "key": "8d1a873f",
  "stars": 6,
- "contributions": 160,
- "repos": 30,
+ "contributions": 162,
+ "repos": 31,
  "followers": 1,
  "languages": [
   [
@@ -11,7 +11,7 @@
   ],
   [
    "HTML",
-   329899
+   361643
   ],
   [
    "Rust",
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 3,
     "day": 21,
     "today": true
    },
@@ -191,6 +191,15 @@
     "open-source",
     "russian"
    ]
+  },
+  {
+   "name": "onyx-laptop-demo",
+   "url": "https://github.com/121kirillmorti/onyx-laptop-demo",
+   "text": "Onyx 16 — демо страницы ноутбука: 3D-модель, текучая типографика при прокрутке, выбор видеокарты RTX 40",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
   },
   {
    "name": "kernel-pc-shop-demo",
