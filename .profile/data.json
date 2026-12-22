@@ -1,8 +1,8 @@
 {
- "key": "9bdbb179",
+ "key": "c994485a",
  "stars": 6,
- "contributions": 158,
- "repos": 29,
+ "contributions": 164,
+ "repos": 31,
  "followers": 1,
  "languages": [
   [
@@ -10,28 +10,28 @@
    1240867
   ],
   [
+   "HTML",
+   440993
+  ],
+  [
+   "JavaScript",
+   364469
+  ],
+  [
    "Rust",
    305916
   ],
   [
-   "HTML",
-   282426
-  ],
-  [
-   "JavaScript",
-   238851
-  ],
-  [
    "Python",
-   195613
+   214990
   ],
   [
    "C++",
    177067
   ],
   [
-   "C#",
-   110290
+   "CSS",
+   116827
   ]
  ],
  "days": [
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,8 +132,8 @@
   ]
  ],
  "streak": {
-  "current": 3,
-  "longest": 3
+  "current": 5,
+  "longest": 5
  },
  "pins": [],
  "all": [
@@ -191,6 +195,24 @@
     "open-source",
     "russian"
    ]
+  },
+  {
+   "name": "arshin-signs-demo",
+   "url": "https://github.com/121kirillmorti/arshin-signs-demo",
+   "text": "Демо-сайт мастерской вывесок «Аршин»: буквы в 2D, 2.5D и 3D, расчёт и примерка на фото фасада",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "kolor-paint-demo",
+   "url": "https://github.com/121kirillmorti/kolor-paint-demo",
+   "text": "Демо: магазин красок с подбором цвета, расчётом расхода и текучим словом при прокрутке",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
   },
   {
    "name": "door-hardware-demo",
