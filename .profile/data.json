@@ -1,8 +1,8 @@
 {
- "key": "c994485a",
+ "key": "4db4679d",
  "stars": 6,
- "contributions": 164,
- "repos": 31,
+ "contributions": 167,
+ "repos": 32,
  "followers": 1,
  "languages": [
   [
@@ -11,11 +11,11 @@
   ],
   [
    "HTML",
-   440993
+   443809
   ],
   [
    "JavaScript",
-   364469
+   413228
   ],
   [
    "Rust",
@@ -31,7 +31,7 @@
   ],
   [
    "CSS",
-   116827
+   139830
   ]
  ],
  "days": [
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 7,
     "day": 22,
     "today": true
    },
@@ -195,6 +195,15 @@
     "open-source",
     "russian"
    ]
+  },
+  {
+   "name": "begunok-demo",
+   "url": "https://github.com/121kirillmorti/begunok-demo",
+   "text": "Демо: ремонт молний и одежды, молния на первом экране и расчёт ремонта",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "arshin-signs-demo",
@@ -319,7 +328,7 @@
    "text": "Демо: онлайн-запись в барбершоп (HTML/JS)",
    "fork": false,
    "stars": 0,
-   "language": "HTML",
+   "language": "JavaScript",
    "topics": []
   },
   {
